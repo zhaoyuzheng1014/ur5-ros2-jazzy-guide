@@ -1,0 +1,10 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.env
+auth.json
+lab_ur_calibration.yaml
+wrist_check_result.json
+!docs/wrist_check_result.json
